@@ -1,0 +1,6 @@
+@EFWebAppiLibros_HostAddress = http://localhost:5126
+
+GET {{EFWebAppiLibros_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

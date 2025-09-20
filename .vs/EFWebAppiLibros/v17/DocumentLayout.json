@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\barab\\OneDrive\\Escritorio\\ProyectosTUP\\2Cuatrimestre2025\\EFWebAppiLibros\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B96AB5E2-A27D-4D54-8F17-A2F822D02263}|EFWebAppiLibros.csproj|c:\\users\\barab\\onedrive\\escritorio\\proyectostup\\2cuatrimestre2025\\efwebappilibros\\controllers\\librocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B96AB5E2-A27D-4D54-8F17-A2F822D02263}|EFWebAppiLibros.csproj|solutionrelative:controllers\\librocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B96AB5E2-A27D-4D54-8F17-A2F822D02263}|EFWebAppiLibros.csproj|c:\\users\\barab\\onedrive\\escritorio\\proyectostup\\2cuatrimestre2025\\efwebappilibros\\data\\repositories\\librorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B96AB5E2-A27D-4D54-8F17-A2F822D02263}|EFWebAppiLibros.csproj|solutionrelative:data\\repositories\\librorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B96AB5E2-A27D-4D54-8F17-A2F822D02263}|EFWebAppiLibros.csproj|c:\\users\\barab\\onedrive\\escritorio\\proyectostup\\2cuatrimestre2025\\efwebappilibros\\data\\repositories\\ilibrorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B96AB5E2-A27D-4D54-8F17-A2F822D02263}|EFWebAppiLibros.csproj|solutionrelative:data\\repositories\\ilibrorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B96AB5E2-A27D-4D54-8F17-A2F822D02263}|EFWebAppiLibros.csproj|c:\\users\\barab\\onedrive\\escritorio\\proyectostup\\2cuatrimestre2025\\efwebappilibros\\data\\models\\autor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B96AB5E2-A27D-4D54-8F17-A2F822D02263}|EFWebAppiLibros.csproj|solutionrelative:data\\models\\autor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B96AB5E2-A27D-4D54-8F17-A2F822D02263}|EFWebAppiLibros.csproj|c:\\users\\barab\\onedrive\\escritorio\\proyectostup\\2cuatrimestre2025\\efwebappilibros\\data\\models\\db_libroscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B96AB5E2-A27D-4D54-8F17-A2F822D02263}|EFWebAppiLibros.csproj|solutionrelative:data\\models\\db_libroscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LibroController.cs",
+              "DocumentMoniker": "C:\\Users\\barab\\OneDrive\\Escritorio\\ProyectosTUP\\2Cuatrimestre2025\\EFWebAppiLibros\\Controllers\\LibroController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LibroController.cs",
+              "ToolTip": "C:\\Users\\barab\\OneDrive\\Escritorio\\ProyectosTUP\\2Cuatrimestre2025\\EFWebAppiLibros\\Controllers\\LibroController.cs",
+              "RelativeToolTip": "Controllers\\LibroController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwCkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T01:09:03.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LibroRepository.cs",
+              "DocumentMoniker": "C:\\Users\\barab\\OneDrive\\Escritorio\\ProyectosTUP\\2Cuatrimestre2025\\EFWebAppiLibros\\Data\\Repositories\\LibroRepository.cs",
+              "RelativeDocumentMoniker": "Data\\Repositories\\LibroRepository.cs",
+              "ToolTip": "C:\\Users\\barab\\OneDrive\\Escritorio\\ProyectosTUP\\2Cuatrimestre2025\\EFWebAppiLibros\\Data\\Repositories\\LibroRepository.cs",
+              "RelativeToolTip": "Data\\Repositories\\LibroRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T01:06:10.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ILibroRepository.cs",
+              "DocumentMoniker": "C:\\Users\\barab\\OneDrive\\Escritorio\\ProyectosTUP\\2Cuatrimestre2025\\EFWebAppiLibros\\Data\\Repositories\\ILibroRepository.cs",
+              "RelativeDocumentMoniker": "Data\\Repositories\\ILibroRepository.cs",
+              "ToolTip": "C:\\Users\\barab\\OneDrive\\Escritorio\\ProyectosTUP\\2Cuatrimestre2025\\EFWebAppiLibros\\Data\\Repositories\\ILibroRepository.cs",
+              "RelativeToolTip": "Data\\Repositories\\ILibroRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T01:03:03.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "db_librosContext.cs",
+              "DocumentMoniker": "C:\\Users\\barab\\OneDrive\\Escritorio\\ProyectosTUP\\2Cuatrimestre2025\\EFWebAppiLibros\\Data\\Models\\db_librosContext.cs",
+              "RelativeDocumentMoniker": "Data\\Models\\db_librosContext.cs",
+              "ToolTip": "C:\\Users\\barab\\OneDrive\\Escritorio\\ProyectosTUP\\2Cuatrimestre2025\\EFWebAppiLibros\\Data\\Models\\db_librosContext.cs",
+              "RelativeToolTip": "Data\\Models\\db_librosContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T00:26:43.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Autor.cs",
+              "DocumentMoniker": "C:\\Users\\barab\\OneDrive\\Escritorio\\ProyectosTUP\\2Cuatrimestre2025\\EFWebAppiLibros\\Data\\Models\\Autor.cs",
+              "RelativeDocumentMoniker": "Data\\Models\\Autor.cs",
+              "ToolTip": "C:\\Users\\barab\\OneDrive\\Escritorio\\ProyectosTUP\\2Cuatrimestre2025\\EFWebAppiLibros\\Data\\Models\\Autor.cs",
+              "RelativeToolTip": "Data\\Models\\Autor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T00:27:41.732Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
